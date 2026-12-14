@@ -28,5 +28,5 @@ if (!defined('ABSPATH')) {
 ?>
 <div class="alert red">
     <p>This plugin is configured to use CDN acceleration, but we couldn't detect it being active on your website. Because the Content Offloader is in use, <strong>some images of this website might be broken</strong>.</p>
-    <p>Please double-check that your website is working accordingly. <a href="https://support.bunny.net/hc/en-us/articles/12936106861596-The-bunny-net-WordPress-plugin-says-CDN-acceleration-is-not-enabled" target="_blank">Read more</a>.</p>
+    <p>Please double-check that your website is working accordingly. <a href="https://bunny.net/docs/integrations/wordpress/troubleshooting-acceleration-not-enabled" target="_blank">Read more</a>.</p>
 </div>

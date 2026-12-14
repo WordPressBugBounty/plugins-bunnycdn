@@ -2,8 +2,8 @@
 Contributors: bunnycdn
 Tags: cdn, performance, video
 Requires at least: 6.7
-Tested up to: 7.1
-Stable tag: 3.1.1
+Tested up to: 7.2
+Stable tag: 3.1.2
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -52,6 +52,9 @@ Replace `197133` with your Stream Library ID and `dc48a09e-d9bb-420a-83d7-72dc23
 All the [Embed parameters](https://docs.bunny.net/docs/stream-embedding-videos#supported-parameters) are supported.
 
 == Changelog ==
+
+= 3.1.2 =
+* Tested with WordPress 7.2;
 
 = 3.1.1 =
 * Tested with WordPress 7.1;
